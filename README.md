@@ -1,6 +1,10 @@
+
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Zekarias%20Tamiru&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Software%20Engineer%20%7C%20System%20Design%20%7C%20AI%20%26%20Technology&descSize=16&descAlignY=58" width="100%" />
+
 # Hi there, I'm Zekarias Tamiru 👋
+
 ### Software Engineer | Full-Stack Developer | Problem Solver
 
 <br/>
@@ -11,12 +15,12 @@
 
 **I turn complex problems into elegant, scalable software solutions.**
 
-As a dedicated **Software Engineer** based in Ethiopia, I specialize in building robust digital products from the ground up. I focus on clean architecture, efficient algorithms, and delivering seamless user experiences.
+As a dedicated **Software Engineer** based in Ethiopia, I specialize in building robust digital products and comprehensive software systems from the ground up. I focus on clean architecture, efficient algorithms, system design, and delivering reliable solutions.
 
-- 🔭 **Current Focus:** Engineering scalable web applications and system architecture  
-- 🎓 **Background:** Studying **Software Engineering** at Haramaya University  
-- 💡 **Philosophy:** Writing clean, maintainable, and efficient code  
-- 🤝 **Collaboration:** Open to teamwork, innovation, and continuous learning  
+- 🔭 **Current Focus:** Engineering scalable software systems and exploring AI-powered applications
+- 🎓 **Education:** BSc in Software Engineering, Haramaya University (2021–2026)
+- 💡 **Philosophy:** Writing clean, maintainable, and efficient code
+- 🤝 **Collaboration:** Open to teamwork, innovation, and continuous learning
 
 <br/>
 
@@ -28,7 +32,6 @@ As a dedicated **Software Engineer** based in Ethiopia, I specialize in building
 
 <td width="40%" valign="center">
 
-<!-- Replace with local file later for reliability -->
 <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%"/>
 
 </td>
@@ -39,9 +42,9 @@ As a dedicated **Software Engineer** based in Ethiopia, I specialize in building
 
 ### 🚀 What I Bring to the Table
 
-| Frontend Engineering | Backend Architecture | System Design |
+| Software Engineering | System Architecture | Problem Solving |
 |:---:|:---:|:---:|
-| Responsive, dynamic, and user-focused interfaces | Secure, scalable APIs and backend systems | Scalable architectures and efficient data flow |
+| Building reliable and maintainable software solutions | Designing scalable systems and efficient data flow | Analyzing complex challenges and developing effective solutions |
 
 ---
 
@@ -50,15 +53,12 @@ As a dedicated **Software Engineer** based in Ethiopia, I specialize in building
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=zacktam12&theme=radical&hide_border=true" />
+
 <br/><br/>
 
 </div>
 
 <br/>
-
----
-
-
 
 ---
 
@@ -70,6 +70,16 @@ As a dedicated **Software Engineer** based in Ethiopia, I specialize in building
   <img src="https://img.shields.io/badge/Email-Contact-blue?style=for-the-badge&logo=gmail" />
 </a>
 
+<a href="https://github.com/zacktam12">
+  <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/zekariastamiru/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+
 </div>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
