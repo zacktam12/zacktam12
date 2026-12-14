@@ -1,85 +1,35 @@
 
-<div align="center">
+name: Generate Contribution Snake
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Zekarias%20Tamiru&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Software%20Engineer%20%7C%20System%20Design%20%7C%20AI%20%26%20Technology&descSize=16&descAlignY=58" width="100%" />
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
 
-# Hi there, I'm Zekarias Tamiru 👋
+permissions:
+  contents: write
 
-### Software Engineer | Full-Stack Developer | Problem Solver
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
 
-<br/>
+    steps:
+      - name: Generate Snake Animation
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: zacktam12
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-<table>
-<tr>
-<td width="55%" valign="center">
-
-**I turn complex problems into elegant, scalable software solutions.**
-
-As a dedicated **Software Engineer** based in Ethiopia, I specialize in building robust digital products and comprehensive software systems from the ground up. I focus on clean architecture, efficient algorithms, system design, and delivering reliable solutions.
-
-- 🔭 **Current Focus:** Engineering scalable software systems and exploring AI-powered applications
-- 🎓 **Education:** BSc in Software Engineering, Haramaya University (2021–2026)
-- 💡 **Philosophy:** Writing clean, maintainable, and efficient code
-- 🤝 **Collaboration:** Open to teamwork, innovation, and continuous learning
-
-<br/>
-
-<a href="mailto:zekariastamiru12@gmail.com">
-  <img src="https://img.shields.io/badge/Contact%20Me-Gmail-blue?style=for-the-badge&logo=gmail" />
-</a>
-
-</td>
-
-<td width="40%" valign="center">
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%"/>
-
-</td>
-</tr>
-</table>
-
----
-
-### 🚀 What I Bring to the Table
-
-| Software Engineering | System Architecture | Problem Solving |
-|:---:|:---:|:---:|
-| Building reliable and maintainable software solutions | Designing scalable systems and efficient data flow | Analyzing complex challenges and developing effective solutions |
-
----
-
-### 📊 Development Activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=zacktam12&theme=radical&hide_border=true" />
-
-<br/><br/>
-
-</div>
-
-<br/>
-
----
-
-### 📫 Let's Connect
-
-<div align="center">
-
-<a href="mailto:zekariastamiru12@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-blue?style=for-the-badge&logo=gmail" />
-</a>
-
-<a href="https://github.com/zacktam12">
-  <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-</a>
-
-<a href="https://www.linkedin.com/in/zekariastamiru/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-</a>
-
-</div>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
+      - name: Publish Snake Animation
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
