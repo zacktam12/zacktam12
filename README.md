@@ -1,7 +1,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Zekarias%20Tamiru&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Software%20Engineer%20%7C%20System%20Design%20%7C%20AI%20%26%20Technology&descSize=16&descAlignY=58" width="100%" />
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,50:203A43,100:2C5364&amp;height=180&amp;section=header&amp;text=Zekarias%20Tamiru&amp;fontSize=42&amp;fontColor=ffffff&amp;animation=twinkling&amp;fontAlignY=35&amp;desc=Software%20Engineer%20%7C%20System%20Design%20%7C%20AI%20%26%20Technology&amp;descSize=16&amp;descAlignY=58" width="100%" />
+</div>
+
 
 # Hi there, I'm Zekarias Tamiru 👋
 
