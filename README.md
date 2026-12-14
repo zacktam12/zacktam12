@@ -1,12 +1,12 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,50:203A43,100:2C5364&amp;height=180&amp;section=header&amp;text=Zekarias%20Tamiru&amp;fontSize=42&amp;fontColor=ffffff&amp;animation=twinkling&amp;fontAlignY=35&amp;desc=Software%20Engineer%20%7C%20System%20Design%20%7C%20AI%20%26%20Technology&amp;descSize=16&amp;descAlignY=58" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,50:203A43,100:2C5364&amp;height=180&amp;section=header&amp;text=Zekarias%20Tamiru&amp;fontSize=42&amp;fontColor=ffffff&amp;animation=twinkling&amp;fontAlignY=35&amp;desc=Software%20Engineer%20%7C%20System%20Design%20%7C%20AI%20and%20Technology&amp;descSize=16&amp;descAlignY=58" width="100%" />
 
 # Hi there, I'm Zekarias Tamiru 👋
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1000&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=750&amp;height=50&amp;lines=Software+Engineer;Full-Stack+Developer;AI+Application+Developer;System+Design+Enthusiast;Building+Scalable+Software+Solutions)](https://git.io/typing-svg)
 
-<br/>
+</div>
 
 <table>
 <tr>
@@ -28,7 +28,6 @@ As a dedicated **Software Engineer** based in Ethiopia, I specialize in building
 </a>
 
 </td>
-
 <td width="40%" valign="center">
 
 <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" />
@@ -51,7 +50,57 @@ As a dedicated **Software Engineer** based in Ethiopia, I specialize in building
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,tailwind,html,css,nodejs,nestjs,express,postgres,mysql,supabase,prisma,git,github,docker,vscode,postman,graphql,vercel,netlify,aws,npm,pnpm" />
+**Programming Languages**
+
+<img src="https://skillicons.dev/icons?i=ts,js,python" />
+
+TypeScript · JavaScript · Python
+
+<br/>
+
+**Frontend Development**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" />
+
+React · Next.js · Tailwind CSS · HTML5 · CSS3
+
+<br/>
+
+**Backend Development**
+
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express" />
+
+Node.js · NestJS · Express.js
+
+<br/>
+
+**Databases & ORM**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,prisma" />
+
+PostgreSQL · MySQL · Supabase · Prisma
+
+<br/>
+
+**Development Tools & DevOps**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman" />
+
+Git · GitHub · Docker · VS Code · Postman
+
+<br/>
+
+**API & Deployment**
+
+<img src="https://skillicons.dev/icons?i=graphql,vercel,netlify,aws" />
+
+GraphQL · Vercel · Netlify · AWS
+
+<br/>
+
+**Package Managers**
+
+npm · pnpm
 
 </div>
 
@@ -62,8 +111,6 @@ As a dedicated **Software Engineer** based in Ethiopia, I specialize in building
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=zacktam12&amp;theme=radical&amp;hide_border=true" />
-
-<br/><br/>
 
 </div>
 
@@ -86,16 +133,16 @@ As a dedicated **Software Engineer** based in Ethiopia, I specialize in building
 <a href="mailto:zekariastamiru12@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-blue?style=for-the-badge&amp;logo=gmail" />
 </a>
-
 <a href="https://github.com/zacktam12">
   <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&amp;logo=github" />
 </a>
-
 <a href="https://www.linkedin.com/in/zekariastamiru/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&amp;logo=linkedin" />
 </a>
 
 </div>
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,50:203A43,100:2C5364&amp;height=100&amp;section=footer" width="100%" />
 
