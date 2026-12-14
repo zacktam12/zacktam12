@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,50:203A43,100:2C5364&amp;height=180&amp;section=header&amp;text=Zekarias%20Tamiru&amp;fontSize=42&amp;fontColor=ffffff&amp;animation=twinkling&amp;fontAlignY=35&amp;desc=Software%20Engineer%20%7C%20System%20Design%20%7C%20AI%20%26%20Technology&amp;descSize=16&amp;descAlignY=58" width="100%" />
 
@@ -32,7 +31,7 @@ As a dedicated **Software Engineer** based in Ethiopia, I specialize in building
 
 <td width="40%" valign="center">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%"/>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" />
 
 </td>
 </tr>
@@ -52,7 +51,7 @@ As a dedicated **Software Engineer** based in Ethiopia, I specialize in building
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,nestjs,express,postgres,mysql,supabase,prisma,tailwind,git,github,docker" />
+<img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,tailwind,html,css,nodejs,nestjs,express,postgres,mysql,supabase,prisma,git,github,docker,vscode,postman,graphql,vercel,netlify,aws,npm,pnpm" />
 
 </div>
 
